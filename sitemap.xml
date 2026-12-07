@@ -20,4 +20,14 @@
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kairo-ai-timetracker.github.io/where-does-my-time-go/"/>
   </url>
+  <url>
+    <loc>https://kairo-ai-timetracker.github.io/track-study-time/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://kairo-ai-timetracker.github.io/nl/studietijd-bijhouden/"/>
+  </url>
+  <url>
+    <loc>https://kairo-ai-timetracker.github.io/nl/studietijd-bijhouden/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kairo-ai-timetracker.github.io/track-study-time/"/>
+  </url>
 </urlset>
