@@ -6,6 +6,7 @@ Pages
 - `/` (EN) and `/nl/` (NL) – landing pages
 - `/where-does-my-time-go/` and `/nl/waar-gaat-mijn-tijd-naartoe/` – guide: 7-day time audit
 - `/track-study-time/` and `/nl/studietijd-bijhouden/` – guide: tracking study time
+- `/build-a-habit-with-streaks/` and `/nl/gewoonte-opbouwen-met-streaks/` – guide: building a habit with streaks
 
 SEO
 - `sitemap.xml` and `robots.txt`; hreflang links between EN and NL versions.
